@@ -68,6 +68,8 @@ features:
 
 Annotium measures **angles** on a photo. For lengths, you measure on site with a tape or meter and Annotium draws a clean dimension line with your value. It does not guess distances from a picture.
 
+<img class="home-portrait-image" src="/images/homepage/annotium-aluminium-profile-dimensions.webp" alt="Aluminium profile held in hand with 26.5 and 60.5 dimension lines drawn on the photo." width="720" height="1280" loading="lazy">
+
 ## Free and Premium
 
 <div class="home-plan-grid">

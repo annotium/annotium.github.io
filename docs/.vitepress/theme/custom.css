@@ -224,6 +224,15 @@
 }
 
 /* Campaign imagery and cards on the documentation homepage. */
+.VPHome .vp-doc .home-portrait-image {
+  display: block;
+  width: 100% !important;
+  max-width: 360px;
+  height: auto;
+  margin: 2rem auto;
+  border-radius: 16px;
+}
+
 .VPHome .vp-doc .home-marketing-image {
   display: block;
   width: 100% !important;
