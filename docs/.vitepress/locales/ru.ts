@@ -49,6 +49,7 @@ export const ru: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
             { text: 'Стрелка', link: '/ru/tools/arrow' },
             { text: 'Измерение линии', link: '/ru/tools/line-measure' },
             { text: 'Размерная линия', link: '/ru/tools/dimension-line' },
+            { text: 'Радиус и диаметр', link: '/ru/tools/radius-diameter' },
             { text: 'Фигуры', link: '/ru/tools/shapes' },
             { text: 'Текст и выноски', link: '/ru/tools/text-callouts' },
             { text: 'Выноска (прямоугольник)', link: '/ru/tools/callout-rectangle' },

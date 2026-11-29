@@ -49,6 +49,7 @@ export const th: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
             { text: 'ลูกศร', link: '/th/tools/arrow' },
             { text: 'วัดเส้น', link: '/th/tools/line-measure' },
             { text: 'เส้นบอกขนาด', link: '/th/tools/dimension-line' },
+            { text: 'รัศมีและเส้นผ่านศูนย์กลาง', link: '/th/tools/radius-diameter' },
             { text: 'รูปทรง', link: '/th/tools/shapes' },
             { text: 'ข้อความและคำบรรยาย', link: '/th/tools/text-callouts' },
             { text: 'คำบรรยาย (สี่เหลี่ยม)', link: '/th/tools/callout-rectangle' },

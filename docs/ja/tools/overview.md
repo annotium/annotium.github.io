@@ -24,6 +24,12 @@ lastUpdated: false
 
 [寸法線を使う (Use Dimension Line)（プレミアム）](/ja/tools/dimension-line)
 
+## 円形の部品を測る
+
+<img src="/images/tools/diameter/diameter-result.webp" alt="赤い直径線が矢印の先端付きで円形の電気コンセントの中心を横切り、サンプルラベルØ30 mmを表示しています。" style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
+
+[半径と直径を使う（プレミアム）](/ja/tools/radius-diameter)
+
 ## 細部を拡大する
 
 <img src="/images/tools/loupe/loupe-result.webp" alt="Annotiumのルーペで配管の接続部を拡大し、その位置を示しています。" style="max-width:720px;width:100%;height:auto;border-radius:12px;" />

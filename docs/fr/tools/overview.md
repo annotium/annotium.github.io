@@ -24,6 +24,12 @@ Choisissez un outil selon le résultat souhaité. Les exemples de mesure utilise
 
 [Utiliser la ligne de cote (Premium)](/fr/tools/dimension-line)
 
+## Mesurer une pièce ronde
+
+<img src="/images/tools/diameter/diameter-result.webp" alt="Une ligne de diamètre rouge à pointes de flèche traverse au centre une prise électrique circulaire et affiche l’étiquette d’exemple Ø30 mm." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
+
+[Utiliser le rayon et le diamètre (Premium)](/fr/tools/radius-diameter)
+
 ## Agrandir un détail
 
 <img src="/images/tools/loupe/loupe-result.webp" alt="Une loupe Annotium agrandit un raccord de plomberie et indique son emplacement." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />

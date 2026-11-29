@@ -49,6 +49,7 @@ export const ptBR: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; 
             { text: 'Seta', link: '/pt-BR/tools/arrow' },
             { text: 'Medir linha', link: '/pt-BR/tools/line-measure' },
             { text: 'Linha de cota', link: '/pt-BR/tools/dimension-line' },
+            { text: 'Raio e diâmetro', link: '/pt-BR/tools/radius-diameter' },
             { text: 'Formas', link: '/pt-BR/tools/shapes' },
             { text: 'Texto e balões', link: '/pt-BR/tools/text-callouts' },
             { text: 'Balão (retângulo)', link: '/pt-BR/tools/callout-rectangle' },

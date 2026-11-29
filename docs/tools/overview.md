@@ -25,6 +25,12 @@ Pick a tool by the result you want. The measurement examples use different photo
 
 [Use Dimension Line (Premium)](/tools/dimension-line)
 
+## Measure a round part
+
+<img src="/images/tools/diameter/diameter-result.webp" alt="A red Diameter line with arrowheads crosses a circular electrical socket through its center and displays the sample label Ø30 mm." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
+
+[Use Radius and Diameter (Premium)](/tools/radius-diameter)
+
 ## Magnify a detail
 
 <img src="/images/tools/loupe/loupe-result.webp" alt="An Annotium loupe magnifies a plumbing connection and points back to its location." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />

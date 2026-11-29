@@ -15,6 +15,18 @@ description: Отметьте расстояние между двумя точ�
 
 На этом исходном изображении уже есть размерные обозначения. Их подписи являются частью изображения и не представляют собой измерения Annotium.
 
+## Примеры
+
+Размерные линии несут значения, измеренные на месте, как на деталях, так и на целых площадях.
+
+<img src="/images/homepage/annotium-aluminium-profile-dimensions.webp" alt="Алюминиевый профиль в руке с размерными линиями 26.5 и 60.5, нарисованными на фотографии." width="720" height="1280" loading="lazy" style="width:100%;max-width:360px;height:auto;display:block;margin:1rem auto;border-radius:12px;" />
+
+<img src="/images/homepage/annotium-pool-dimensions.webp" alt="Аэрофотоснимок бассейна с пунктирными размерными линиями с подписями 15 и 30." width="1216" height="854" loading="lazy" style="width:100%;height:auto;border-radius:12px;" />
+
+## Радиус и диаметр
+
+Для круглых деталей используйте **Радиус (Radius)** или **Диаметр (Diameter)** из группы фигур вместо прямой размерной линии. См. [Радиус и диаметр](/ru/tools/radius-diameter) (Премиум).
+
 ## Далее
 
 [Измерить гаражные ворота с помощью измерения линии](/ru/tools/line-measure) · [Все инструменты](/ru/tools/overview)

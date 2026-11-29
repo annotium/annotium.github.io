@@ -49,6 +49,7 @@ export const ja: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
             { text: '矢印', link: '/ja/tools/arrow' },
             { text: '線の計測', link: '/ja/tools/line-measure' },
             { text: '寸法線', link: '/ja/tools/dimension-line' },
+            { text: '半径と直径', link: '/ja/tools/radius-diameter' },
             { text: '図形', link: '/ja/tools/shapes' },
             { text: 'テキストと吹き出し', link: '/ja/tools/text-callouts' },
             { text: '吹き出し(長方形)', link: '/ja/tools/callout-rectangle' },

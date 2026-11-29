@@ -15,6 +15,18 @@ description: 두 지점 사이의 거리를 표시하고 대상이 가려지지 
 
 이 참고 이미지에는 이미 치수 주석이 포함되어 있습니다. 라벨은 제공된 이미지의 일부이며 Annotium 측정값이 아닙니다.
 
+## 예시
+
+치수선에는 부품부터 넓은 영역까지 현장에서 측정한 값을 담을 수 있습니다.
+
+<img src="/images/homepage/annotium-aluminium-profile-dimensions.webp" alt="손에 든 알루미늄 프로파일 사진에 26.5와 60.5 치수선이 그려져 있습니다." width="720" height="1280" loading="lazy" style="width:100%;max-width:360px;height:auto;display:block;margin:1rem auto;border-radius:12px;" />
+
+<img src="/images/homepage/annotium-pool-dimensions.webp" alt="수영장을 위에서 찍은 사진에 15와 30 라벨이 있는 점선 치수선이 표시되어 있습니다." width="1216" height="854" loading="lazy" style="width:100%;height:auto;border-radius:12px;" />
+
+## 반지름과 지름
+
+원형 부품에는 직선 치수선 대신 도형 그룹의 **반지름 (Radius)** 또는 **지름 (Diameter)**을 사용하세요. [반지름과 지름](/ko/tools/radius-diameter) (프리미엄)을 참고하세요.
+
 ## 다음
 
 [선 측정으로 차고 문 가로 길이 측정하기](/ko/tools/line-measure) · [모든 도구 살펴보기](/ko/tools/overview)

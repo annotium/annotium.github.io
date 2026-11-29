@@ -46,6 +46,7 @@ export const en: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
             { text: 'Arrow', link: '/tools/arrow' },
             { text: 'Line Measure', link: '/tools/line-measure' },
             { text: 'Dimension Line', link: '/tools/dimension-line' },
+            { text: 'Radius and Diameter', link: '/tools/radius-diameter' },
             { text: 'Shapes', link: '/tools/shapes' },
             { text: 'Text and callouts', link: '/tools/text-callouts' },
             { text: 'Callout (Rectangle)', link: '/tools/callout-rectangle' },

@@ -49,6 +49,7 @@ export const fr: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
             { text: 'Flèche', link: '/fr/tools/arrow' },
             { text: 'Mesure de ligne', link: '/fr/tools/line-measure' },
             { text: 'Ligne de cote', link: '/fr/tools/dimension-line' },
+            { text: 'Rayon et diamètre', link: '/fr/tools/radius-diameter' },
             { text: 'Formes', link: '/fr/tools/shapes' },
             { text: 'Texte et bulles', link: '/fr/tools/text-callouts' },
             { text: 'Bulle (rectangle)', link: '/fr/tools/callout-rectangle' },

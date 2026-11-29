@@ -24,6 +24,12 @@ lastUpdated: false
 
 [Использовать размерную линию (Премиум)](/ru/tools/dimension-line)
 
+## Измерить круглую деталь
+
+<img src="/images/tools/diameter/diameter-result.webp" alt="Красная линия диаметра со стрелками пересекает круглую электрическую розетку через центр и показывает образец подписи Ø30 mm." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
+
+[Использовать радиус и диаметр (Премиум)](/ru/tools/radius-diameter)
+
 ## Увеличить деталь
 
 <img src="/images/tools/loupe/loupe-result.webp" alt="Лупа (Loupe) Annotium увеличивает сантехническое соединение и указывает на его местоположение." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />

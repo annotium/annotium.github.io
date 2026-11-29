@@ -24,6 +24,12 @@ lastUpdated: false
 
 [使用尺寸线 (Dimension Line)（高级版）](/zh-CN/tools/dimension-line)
 
+## 测量圆形部件
+
+<img src="/images/tools/diameter/diameter-result.webp" alt="一条带箭头尖端的红色直径线穿过圆形电气插座的中心，并显示示例标签 Ø30 mm。" style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
+
+[使用半径和直径（高级版）](/zh-CN/tools/radius-diameter)
+
 ## 放大细节
 
 <img src="/images/tools/loupe/loupe-result.webp" alt="Annotium 的放大镜放大了一处管道连接，并指向其所在位置。" style="max-width:720px;width:100%;height:auto;border-radius:12px;" />

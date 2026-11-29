@@ -49,6 +49,7 @@ export const es: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
             { text: 'Flecha', link: '/es/tools/arrow' },
             { text: 'Medir línea', link: '/es/tools/line-measure' },
             { text: 'Línea de cota', link: '/es/tools/dimension-line' },
+            { text: 'Radio y diámetro', link: '/es/tools/radius-diameter' },
             { text: 'Formas', link: '/es/tools/shapes' },
             { text: 'Texto y llamadas', link: '/es/tools/text-callouts' },
             { text: 'Llamada (rectángulo)', link: '/es/tools/callout-rectangle' },

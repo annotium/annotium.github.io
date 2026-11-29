@@ -24,6 +24,12 @@ Escolha uma ferramenta de acordo com o resultado que você quer. Os exemplos de 
 
 [Usar **Linha de cota (Dimension Line)** (Premium)](/pt-BR/tools/dimension-line)
 
+## Meça uma peça redonda
+
+<img src="/images/tools/diameter/diameter-result.webp" alt="Uma linha vermelha de Diâmetro com pontas de seta atravessa o centro de uma tomada elétrica circular e mostra o rótulo de exemplo Ø30 mm." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
+
+[Usar Raio e Diâmetro (Premium)](/pt-BR/tools/radius-diameter)
+
 ## Amplie um detalhe
 
 <img src="/images/tools/loupe/loupe-result.webp" alt="Uma lupa do Annotium amplia uma conexão hidráulica e aponta para o local dela." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />

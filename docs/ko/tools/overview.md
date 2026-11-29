@@ -24,6 +24,12 @@ lastUpdated: false
 
 [치수선 사용하기 (프리미엄)](/ko/tools/dimension-line)
 
+## 원형 부품 측정하기
+
+<img src="/images/tools/diameter/diameter-result.webp" alt="화살촉이 있는 빨간색 지름 선이 원형 전기 콘센트의 중심을 가로지르고 샘플 라벨 Ø30 mm가 표시되어 있습니다." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
+
+[반지름과 지름 사용하기 (프리미엄)](/ko/tools/radius-diameter)
+
 ## 세부 항목 확대하기
 
 <img src="/images/tools/loupe/loupe-result.webp" alt="Annotium 돋보기가 배관 연결부를 확대하고 해당 위치를 가리킵니다." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />

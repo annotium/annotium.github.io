@@ -49,6 +49,7 @@ export const ko: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
             { text: '화살표', link: '/ko/tools/arrow' },
             { text: '선 측정', link: '/ko/tools/line-measure' },
             { text: '치수선', link: '/ko/tools/dimension-line' },
+            { text: '반지름과 지름', link: '/ko/tools/radius-diameter' },
             { text: '도형', link: '/ko/tools/shapes' },
             { text: '텍스트와 말풍선', link: '/ko/tools/text-callouts' },
             { text: '말풍선(사각형)', link: '/ko/tools/callout-rectangle' },

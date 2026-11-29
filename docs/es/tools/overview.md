@@ -24,6 +24,12 @@ Elige una herramienta según el resultado que quieras obtener. Los ejemplos de m
 
 [Usar Línea de cota (Premium)](/es/tools/dimension-line)
 
+## Medir una pieza redonda
+
+<img src="/images/tools/diameter/diameter-result.webp" alt="Una línea roja de Diámetro con flechas en ambos extremos atraviesa el centro de una toma eléctrica circular y muestra la etiqueta de ejemplo Ø30 mm." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
+
+[Usar Radio y Diámetro (Premium)](/es/tools/radius-diameter)
+
 ## Ampliar un detalle
 
 <img src="/images/tools/loupe/loupe-result.webp" alt="Una Lupa (Loupe) de Annotium amplía una conexión de plomería y señala su ubicación." style="max-width:720px;width:100%;height:auto;border-radius:12px;" />

@@ -15,6 +15,18 @@ description: ทำเครื่องหมายระยะระหว่�
 
 รูปอ้างอิงนี้มีคำอธิบายขนาดอยู่แล้ว ป้ายกำกับเหล่านั้นเป็นส่วนหนึ่งของรูปภาพที่ให้มา ไม่ใช่ค่าที่วัดด้วย Annotium
 
+## ตัวอย่าง
+
+เส้นวัดขนาดใส่ค่าที่คุณวัดจริงหน้างานได้ ทั้งบนชิ้นส่วนและพื้นที่ทั้งหมด
+
+<img src="/images/homepage/annotium-aluminium-profile-dimensions.webp" alt="อะลูมิเนียมโปรไฟล์ที่ถืออยู่ในมือ พร้อมเส้นวัดขนาด 26.5 และ 60.5 ที่วาดบนรูป" width="720" height="1280" loading="lazy" style="width:100%;max-width:360px;height:auto;display:block;margin:1rem auto;border-radius:12px;" />
+
+<img src="/images/homepage/annotium-pool-dimensions.webp" alt="ภาพถ่ายมุมสูงของสระว่ายน้ำ ที่มีเส้นวัดขนาดแบบเส้นประที่มีป้าย 15 และ 30" width="1216" height="854" loading="lazy" style="width:100%;height:auto;border-radius:12px;" />
+
+## รัศมีและเส้นผ่านศูนย์กลาง
+
+สำหรับชิ้นส่วนทรงกลม ให้ใช้ **รัศมี (Radius)** หรือ **เส้นผ่านศูนย์กลาง (Diameter)** จากกลุ่มรูปทรงแทนเส้นวัดขนาดแบบตรง ดู [รัศมีและเส้นผ่านศูนย์กลาง](/th/tools/radius-diameter) (พรีเมียม)
+
 ## ถัดไป
 
 [วัดความกว้างประตูโรงรถด้วยเครื่องมือวัดระยะเส้น](/th/tools/line-measure) · [ดูเครื่องมือทั้งหมด](/th/tools/overview)

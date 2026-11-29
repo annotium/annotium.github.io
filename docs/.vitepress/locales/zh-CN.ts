@@ -49,6 +49,7 @@ export const zhCN: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; 
             { text: '箭头', link: '/zh-CN/tools/arrow' },
             { text: '线段测量', link: '/zh-CN/tools/line-measure' },
             { text: '尺寸线', link: '/zh-CN/tools/dimension-line' },
+            { text: '半径与直径', link: '/zh-CN/tools/radius-diameter' },
             { text: '形状', link: '/zh-CN/tools/shapes' },
             { text: '文字与标注框', link: '/zh-CN/tools/text-callouts' },
             { text: '标注(矩形)', link: '/zh-CN/tools/callout-rectangle' },

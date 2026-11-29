@@ -24,6 +24,12 @@ lastUpdated: false
 
 [ใช้เส้นวัดขนาด (Dimension Line, พรีเมียม)](/th/tools/dimension-line)
 
+## วัดชิ้นส่วนทรงกลม
+
+<img src="/images/tools/diameter/diameter-result.webp" alt="เส้นผ่านศูนย์กลางสีแดงพร้อมหัวลูกศรพาดผ่านเต้ารับไฟฟ้าทรงกลมตรงกลาง และแสดงป้ายตัวอย่าง Ø30 mm" style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
+
+[ใช้รัศมีและเส้นผ่านศูนย์กลาง (พรีเมียม)](/th/tools/radius-diameter)
+
 ## ขยายรายละเอียด
 
 <img src="/images/tools/loupe/loupe-result.webp" alt="แว่นขยายของ Annotium ขยายจุดเชื่อมต่อท่อประปาและชี้กลับไปยังตำแหน่งของจุดนั้น" style="max-width:720px;width:100%;height:auto;border-radius:12px;" />
