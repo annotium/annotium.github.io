@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-_Last updated: September 27, 2026_
+_Last updated: December 16, 2026_
 
 This Privacy Policy explains how Annotium ("the App"), developed by Hoang Le ("we", "us", "our"), handles information when you use it. Annotium does not require an account, does not run its own server, and does not upload your photos anywhere on its own — most of what the App does happens entirely on your device. This policy also covers the third-party services the App relies on for crash reporting, analytics, and purchases.
 
@@ -39,6 +39,10 @@ We use Firebase Crashlytics to understand crashes so we can fix bugs and improve
 
 **Older versions (before 4.9.1):** those versions also used Firebase Analytics to collect general, aggregated app usage (for example, which features are used and on which device types). Advertising-identifier collection was disabled in that configuration, so Analytics never received your device's advertising ID. Version 4.9.1 removes Firebase Analytics entirely; the App no longer collects usage-analytics data of any kind.
 
+### This website
+
+This help website (annotium.github.io) uses Google Analytics to measure aggregated visits, such as which pages are viewed, the referring site, and approximate country, device, and browser type. Google Analytics uses cookies and processes this data on Google's servers under [Google's Privacy Policy](https://policies.google.com/privacy). We do not use it to identify individual visitors, and it is separate from the App: nothing you do in the App is sent to Google Analytics. You can block it with your browser's cookie or tracking-protection settings or with the [Google Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout).
+
 ## 5. Purchases
 
 In-app purchases (the PRO subscription and the legacy one-time purchases) are processed entirely by Apple's App Store or Google Play. We receive confirmation that a purchase was made (so the App can unlock the corresponding features) but we do not receive or store your payment card details — those are handled solely by Apple/Google under their own privacy policies.
@@ -61,6 +65,7 @@ The App is not directed at children under 13, and we do not knowingly collect pe
 - Revoke microphone permission any time in your device settings to disable voice typing.
 - If you are still on version 4.7.x or earlier, decline or reset ad tracking consent (App Tracking Transparency on iOS, or your device's ad settings on Android) to limit personalized advertising — or simply update the App, which has no ads.
 - Uninstall the App to remove all locally stored data.
+- Block cookies or install the Google Analytics opt-out add-on to stop analytics on this website.
 
 ## 10. Changes to This Policy
 
