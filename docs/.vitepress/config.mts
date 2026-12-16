@@ -10,6 +10,7 @@ import { th } from './locales/th'
 import { ko } from './locales/ko'
 
 const siteUrl = 'https://annotium.github.io'
+const gaMeasurementId = 'G-KHJQS9P0RF'
 const localeLanguages: Record<string, string> = {
   'zh-CN': 'zh-CN', fr: 'fr', es: 'es', 'pt-BR': 'pt-BR',
   ru: 'ru', ja: 'ja', th: 'th', ko: 'ko'
@@ -26,7 +27,14 @@ export default defineConfig({
   sitemap: { hostname: siteUrl },
   head: [
     ['meta', { name: 'theme-color', content: '#c2410c' }],
-    ['link', { rel: 'icon', href: '/logo.png', type: 'image/png' }]
+    ['link', { rel: 'icon', href: '/logo.png', type: 'image/png' }],
+    // Google Analytics 4. SPA route changes are tracked by GA4 Enhanced Measurement
+    // ("Page changes based on browser history events"), so no router hook is needed.
+    ['script', { async: '', src: `https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}` }],
+    ['script', {}, `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${gaMeasurementId}');`]
   ],
   transformHead({ title, description, pageData, siteConfig }) {
     const image = `${siteUrl}/images/homepage/annotium-social.jpg`
