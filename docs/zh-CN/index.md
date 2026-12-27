@@ -85,10 +85,10 @@ Annotium 可以在照片上测量**角度**。测量长度时，请先在现场�
 
 <div class="store-links">
   <a class="store-links__app-store" href="https://apps.apple.com/us/app/annotium-photo-markup/id1537304734" aria-label="在 App Store 下载 Annotium">
-    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="在 App Store 下载">
+    <img src="/images/badges/app-store.svg" width="144" height="48" alt="在 App Store 下载">
   </a>
   <a class="store-links__google-play" href="https://play.google.com/store/apps/details?id=app.ngockhanh.annotium" aria-label="在 Google Play 获取 Annotium">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="在 Google Play 获取">
+    <img src="/images/badges/google-play.svg" width="162" height="48" alt="在 Google Play 获取">
   </a>
 </div>
 

@@ -85,10 +85,10 @@ Annotium mide **ángulos** en una foto. Para medir longitudes, usa una cinta mé
 
 <div class="store-links">
   <a class="store-links__app-store" href="https://apps.apple.com/us/app/annotium-photo-markup/id1537304734" aria-label="Descargar Annotium en App Store">
-    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Descargar en App Store">
+    <img src="/images/badges/app-store.svg" width="144" height="48" alt="Descargar en App Store">
   </a>
   <a class="store-links__google-play" href="https://play.google.com/store/apps/details?id=app.ngockhanh.annotium" aria-label="Obtener Annotium en Google Play">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Obtener en Google Play">
+    <img src="/images/badges/google-play.svg" width="162" height="48" alt="Obtener en Google Play">
   </a>
 </div>
 

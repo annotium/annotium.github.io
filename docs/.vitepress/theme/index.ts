@@ -31,13 +31,14 @@ export default {
     app.component('YouTubeVideo', YouTubeVideo)
   },
   Layout: () => {
-    const { lang } = useData()
+    const { lang, frontmatter } = useData()
     return h(
       DefaultTheme.Layout,
       null,
       {
+        // Pages that reuse the home layout can opt out with `banner: false`.
         'home-hero-before': () =>
-          h('img', {
+          frontmatter.value.banner === false ? null : h('img', {
             class: 'home-hero-banner',
             src: '/images/homepage/annotium-header-v2.webp',
             alt: heroAlt[lang.value] ?? heroAlt['en-US'],

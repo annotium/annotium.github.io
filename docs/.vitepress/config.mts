@@ -79,6 +79,16 @@ gtag('config', '${gaMeasurementId}');`]
   themeConfig: {
     logo: '/logo.png',
     siteTitle: 'Annotium',
+    // Serialized to the client, so it must stay self-contained. English-only pages
+    // switch to the target locale's home instead of a page that does not exist.
+    i18nRouting: (data, route, targetLocale) => {
+      const home = targetLocale === 'root' ? '/' : `/${targetLocale}/`
+      const page = route.data.relativePath
+      if (page === 'services.md' || page.startsWith('legal/')) return home
+      const current = data.localeIndex.value
+      const topic = current === 'root' ? page : page.slice(current.length + 1)
+      return home + topic.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '') + route.query + route.hash
+    },
     lastUpdated: {
       formatOptions: { dateStyle: 'medium', timeZone: 'UTC', forceLocale: true },
     },

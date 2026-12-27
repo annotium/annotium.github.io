@@ -10,7 +10,8 @@ export const en: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
       { text: 'Tools', link: '/tools/overview' },
       { text: 'Workflows', link: '/workflows/projects' },
       { text: 'Help', link: '/help/troubleshooting' },
-      { text: 'Updates', link: '/updates/' }
+      { text: 'Updates', link: '/updates/' },
+      { text: 'Services', link: '/services' }
     ],
     sidebar: {
       '/guide/': [

@@ -85,10 +85,10 @@ Annotium วัด **มุม** บนรูปภาพได้ สำหร�
 
 <div class="store-links">
   <a class="store-links__app-store" href="https://apps.apple.com/us/app/annotium-photo-markup/id1537304734" aria-label="ดาวน์โหลด Annotium บน App Store (Download Annotium on the App Store)">
-    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="ดาวน์โหลดบน App Store (Download on the App Store)">
+    <img src="/images/badges/app-store.svg" width="144" height="48" alt="ดาวน์โหลดบน App Store (Download on the App Store)">
   </a>
   <a class="store-links__google-play" href="https://play.google.com/store/apps/details?id=app.ngockhanh.annotium" aria-label="ดาวน์โหลด Annotium บน Google Play (Get Annotium on Google Play)">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="ดาวน์โหลดบน Google Play (Get it on Google Play)">
+    <img src="/images/badges/google-play.svg" width="162" height="48" alt="ดาวน์โหลดบน Google Play (Get it on Google Play)">
   </a>
 </div>
 
