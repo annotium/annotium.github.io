@@ -7,7 +7,7 @@ banner: false
 hero:
   name: Development services
   text: Build a new app. Improve the software you already rely on.
-  tagline: I help businesses build websites, mobile apps and internal tools, and keep existing systems running reliably. Work directly with the developer behind Annotium.
+  tagline: Help businesses build websites, mobile apps and internal tools, and keep existing systems running reliably. Work directly with the developer behind Annotium.
   actions:
     - theme: brand
       text: Email me about a project
@@ -40,7 +40,7 @@ hero:
     <h3>Upgrades to existing software</h3>
     <ul>
       <li>Outdated frameworks, libraries and OS support</li>
-      <li>Security patches for known vulnerabilities (CVEs)</li>
+      <li>Security patches for known vulnerabilities</li>
       <li>Slow pages, crashes and long-standing bugs</li>
       <li>Redesigns, new features and data migration</li>
     </ul>
